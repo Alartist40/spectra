@@ -1,0 +1,6 @@
+{
+  "id": "bible",
+  "harness": "https://github.com/Alartist40/mazzaroth-harness",
+  "entry": "src/BibleWorkspace.tsx",
+  "updated": "2026-12-09"
+}
