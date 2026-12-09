@@ -1,6 +1,7 @@
 {
-  "id": "bible",
+  "id": "spectra",
+  "version": "1.0.0",
   "harness": "https://github.com/Alartist40/mazzaroth-harness",
-  "entry": "src/BibleWorkspace.tsx",
+  "entry": "src/DatascienceWorkspace.tsx",
   "updated": "2026-12-09"
 }
